@@ -50,14 +50,32 @@ description: "About John Saleeb: medical student, the physician-patient relation
     <h2>Jeff Ubben Posse Fellowship</h2>
     <p>
       In summer 2024, as a Northwestern Posse Scholar, I was one of five students selected as a Jeff Ubben Posse Fellow.
-      I was paired with Dr. Bryan T. Kelly, CEO of Hospital for Special Surgery, and spent the summer seeing how a leading hospital is run.
-      Afterward, I interviewed Dr. Kelly about medicine, orthopedics, and leadership.
+      I was hosted by Dr. Bryan T. Kelly, CEO of Hospital for Special Surgery, the world's top-ranked orthopedic hospital.
+    </p>
+    <p>
+      The fellowship began in Kumasi, Ghana, where I joined HSS orthopedic trauma surgeon Dr. Andrew Grose at Komfo Anokye Teaching Hospital.
+      I shadowed trauma care, stayed with a host family, and joined the HSS-Ghana partner meeting, where I learned from Ghana's Presidential Health Advisor about the public health challenges surrounding musculoskeletal care.
+    </p>
+    <p>
+      Back in New York, I split my time across three parts of HSS: the Research Institute, where I worked on a study of pain management trends in knee replacement later published in <em>Anesthesiology</em>;
+      the Innovation Office, where I built an app to track the hospital's orthopedic patents; and the Executive Office, where I shadowed Dr. Kelly in the OR and clinic.
+      His advice has stayed with me: patients are the most important person in the room.
     </p>
     <div class="feature-links">
       <a href="https://www.possefoundation.org/news-and-events/ubben-posse-fellow-interviews-dr-bryan-t-kelly-md-mba" target="_blank" rel="noopener" class="btn btn-primary">Read My Interview</a>
       <a href="https://www.pr.com/press-release/917737" target="_blank" rel="noopener" class="btn btn-secondary">Fellowship Announcement</a>
     </div>
   </div>
+</section>
+
+<section class="goals-section">
+  <h2>Service &amp; Leadership</h2>
+  <ul class="goals-list">
+    <li>Founded Northwestern's first undergraduate chapter of the National Arab-American Medical Association, offering shadowing, research workshops, and mentorship for Arab pre-med students.</li>
+    <li>Served as the Middle Eastern and North African student governor in Northwestern's student government, advocating for MENA study abroad programs and a MENA identity option on university forms.</li>
+    <li>Started as a high school volunteer at Cerritos Surgery Center and grew into an operating room assistant, observing more than 500 surgeries.</li>
+    <li>Resident Assistant at Northwestern, food pantry volunteer in Evanston, and a tutor for Middle Eastern immigrant students through my church back home.</li>
+  </ul>
 </section>
 
 <section class="contact-section">

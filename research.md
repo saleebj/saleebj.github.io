@@ -20,7 +20,7 @@ description: "Explore John Saleeb's research and future goals in healthcare, pat
       <span class="project-tag">Cardiology & Wearables</span>
       <h3>SENSE-AS Wearable Diagnostics</h3>
       <p>
-        Collaborating on the development and validation of wearable sensor technologies (SENSE-AS) for non-invasive, acoustic-based detection of aortic stenosis. Implementing data analysis on phonocardiograms (PCG) and electrocardiograms (ECG) to identify severity biomarkers.
+        In the Rogers Lab at Northwestern, helping develop low-cost wearable microsensors, including SENSE-AS for non-invasive detection of aortic stenosis. My work spans heart rate variability analysis of ECG data, machine learning models, and hands-on chip assembly with micro-suturing.
       </p>
       <div class="project-footer">
         <span class="project-tech">Signal Processing • Python • Wearable Tech</span>
@@ -32,11 +32,23 @@ description: "Explore John Saleeb's research and future goals in healthcare, pat
       <span class="project-tag">Orthopedic Anesthesia & Analytics</span>
       <h3>Perioperative Pain Management & Opioid Mitigation</h3>
       <p>
-        Analyzing patient records and surgical cohorts undergoing total knee arthroplasty (TKA). Reviewing trends in nonopioid analgesic modes and perioperative methadone use to optimize postoperative comfort and dramatically lower dependency risks.
+        At the Hospital for Special Surgery Research Institute, analyzed national surgical cohorts undergoing total knee arthroplasty to track how nonopioid pain management has changed over time in inpatient and outpatient care. Published in <em>Anesthesiology</em>.
       </p>
       <div class="project-footer">
         <span class="project-tech">Healthcare Analytics • R • Clinical Data</span>
         <span>2024 - Present</span>
+      </div>
+    </div>
+
+    <div class="project-card">
+      <span class="project-tag">Sports Medicine &amp; Orthopedics</span>
+      <h3>Elbow Injuries in Tennis and Pickleball Athletes</h3>
+      <p>
+        With Northwestern orthopedic surgeon Dr. Vehniah Tjong, refined more than 900,000 records from the National Electronic Injury Surveillance System down to roughly 8,000 relevant cases, then analyzed how elbow injuries differ by gender across tennis and pickleball players.
+      </p>
+      <div class="project-footer">
+        <span class="project-tech">NEISS • Data Analysis • Sports Medicine</span>
+        <span>2023</span>
       </div>
     </div>
 
