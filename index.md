@@ -37,7 +37,7 @@ description: "John Saleeb is a first-year medical student at the University of M
     
     <div class="stat-card">
       <h3>Ubben Posse Fellow</h3>
-      <p>2024 Jeff Ubben Posse Fellow, mentored by Dr. Bryan T. Kelly, CEO of Hospital for Special Surgery. <a href="{{ '/about/#ubben' | relative_url }}">Read more</a>.</p>
+      <p>2024 Jeff Ubben Posse Fellow hosted by Dr. Bryan T. Kelly, CEO of Hospital for Special Surgery, the world's top-ranked orthopedic hospital, including orthopedic trauma work in Kumasi, Ghana. <a href="{{ '/about/#ubben' | relative_url }}">Read more</a>.</p>
     </div>
   </div>
 </section>
